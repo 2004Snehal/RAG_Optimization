@@ -1,0 +1,10 @@
+chromadb
+groq
+numpy
+pandas
+python-dotenv
+sentence_transformers
+jupyter
+ipykernel
+notebook
+openpyxl

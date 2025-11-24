@@ -1,0 +1,2274 @@
+{
+  "Soups": {
+    "Vegetarian": [
+      {
+        "Name": "Hot & Sour Chicken",
+        "Price": "$8.99",
+        "Description": "A flavorful broth with tender chicken pieces, balanced with a blend of spicy & tangy notes, and loaded with soup fresh vegetables for a hearty and invigorating dish."
+      }
+    ],
+    "General": [
+      {
+        "Name": "Sweet Corn Soup",
+        "Price": "$7.99",
+        "Description": "A light & creamy soup made with tender sweet corn, flavored with mild spices & herbs, perfect as a warm starter or a comforting meal."
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Sweet Corn Chicken Soup",
+        "Price": "$8.99",
+        "Description": "A light & creamy soup made with tender sweet corn, juicy chicken & egg, flavored with mild spices & herbs, perfect as a warm starter or a comforting meal."
+      }
+    ]
+  },
+  "Soups / Shorba": {
+    "Vegetarian": [
+      {
+        "Name": "Veg Manchow",
+        "Price": "$7.99",
+        "Description": "Various veggies, Thickened with broth and served with fried noodles on side."
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Chicken Manchow",
+        "Price": "$8.99",
+        "Description": "Veggies & Chicken, Thickened with Broth and Fried Noodles on side."
+      }
+    ]
+  },
+  "Soup and Shorba": {
+    "General": [
+      {
+        "Name": "Cream of Tomato Soup",
+        "Price": "$7.99",
+        "Description": "Tomato soup floured with cream and tangy and rich in garlic and black pepper."
+      }
+    ],
+    "Vegetarian": [
+      {
+        "Name": "veg Hot and Sour Soup",
+        "Price": "$7.99",
+        "Description": "Spicy soup made with fresh vegetables, and medley of mushroom and soya sauce."
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Chicken Hot & Sour Soup",
+        "Price": "$8.99",
+        "Description": "Savoury soup with a balance of spicy and tangy flavours."
+      }
+    ]
+  },
+  "Chaats": {
+    "General": [
+      {
+        "Name": "Pani Puri",
+        "Price": "$9.99",
+        "Description": "Crisp, flavorful puri shells filled with spiced potatoes, chickpeas, and tangy tamarind water, served with a side of zesty chutney."
+      },
+      {
+        "Name": "Vodka Pani Puri Shots",
+        "Price": "$15.99",
+        "Description": "Crunchy puri shells filled with spiced potatoes, onions, and tangy tamarind broth, served with a shot of chilled vodka."
+      },
+      {
+        "Name": "Chaat Papdi",
+        "Price": "$9.99",
+        "Description": "Crunchy fried flour bread crisps served with a zesty yogurt-based sauce, fresh cilantro, and a hint of cumin."
+      },
+      {
+        "Name": "Dahi Puri",
+        "Price": "$10.99",
+        "Description": "Crunchy puri shells filled with yogurt, tamarind chutney, and crispy potatoes, served chilled."
+      },
+      {
+        "Name": "Aloo Chaat",
+        "Price": "$8.99",
+        "Description": "Crisp fried potatoes, tangy yogurt, and zesty tamarind come together in a harmonious balance of flavors and textures."
+      },
+      {
+        "Name": "Dahi Bhalla",
+        "Price": "$9.99",
+        "Description": "Crisp fried lentil dough balls served in a tangy yogurt sauce with a hint of cumin and coriander."
+      },
+      {
+        "Name": "Tikki Chaat",
+        "Price": "$10.99",
+        "Description": "Crispy fried potato and pea patty served in a tangy tamarind broth with crunchy onions and cilantro."
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Chicken Chatkara Gol gappe",
+        "Price": "$12.99",
+        "Description": "Tender chicken cooked in a rich tomato-based curry, served in crispy gol gappe shells with a hint of cumin and coriander."
+      }
+    ]
+  },
+  "Momos Lovers": {
+    "Vegetarian": [
+      {
+        "Name": "Veg Kurkure Momos",
+        "Price": "$16.99",
+        "Description": "Crispy, deep fried veg dumplings, offering a crunchy texture, bold flavor & served with in house sauce."
+      },
+      {
+        "Name": "Veg Tandoori Momos",
+        "Price": "$17.99",
+        "Description": "Marinated with tandoori spices, grilled to perfection for a smoky flavorful twist."
+      },
+      {
+        "Name": "Veg Makhani Momos",
+        "Price": "$17.99",
+        "Description": "Delhi special momos in Shahi makhani gravy."
+      },
+      {
+        "Name": "Veg Chilli Momos",
+        "Price": "$16.99",
+        "Description": "Pan fried veg momos tossed in savoury sauce with coloured peppers, and onions and chilly."
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Steamed Chicken Momos",
+        "Price": "$16.99",
+        "Description": "Steamed dumplings filled with minced chicken and spices served with spicy sauce.."
+      },
+      {
+        "Name": "Chicken Chilli Momos",
+        "Price": "$17.99",
+        "Description": "Steamed dumplings filled with minced chicken and spices tossed with peppers, onions, chilli sauce & served with spicy sauce."
+      },
+      {
+        "Name": "Chicken Tandoori Momos",
+        "Price": "$17.99",
+        "Description": "Marinated with tandoori  spices, & grilled to perfection for a smoky flavorful twist."
+      },
+      {
+        "Name": "Chicken Kurkure Momos",
+        "Price": "$17.99",
+        "Description": "Cripy, deep fried chicken dumplings, offering a crunchy texture, bold flavor & served with in house sauce"
+      },
+      {
+        "Name": "Butter Chicken Momos",
+        "Price": "$17.99",
+        "Description": "In house momos in chef's special butter chicken gravy."
+      },
+      {
+        "Name": "Chilli Chicken Momos",
+        "Price": "$17.99",
+        "Description": "Pan fried chicken momos tossed in savoury sauce with coloured peppers, and onions and chilly."
+      }
+    ]
+  },
+  "Delhi Style Rumali Rolls and Naan Rolls": {
+    "Non-Vegetarian": [
+      {
+        "Name": "Chicken Seekh Kabab Roll (2 pcs)",
+        "Price": "$11.99",
+        "Description": "Tender chicken seekh kabab wrapped in a soft roll."
+      },
+      {
+        "Name": "Chicken Tikka Wrap",
+        "Price": "$11.99",
+        "Description": "Tender chicken in a flavorful wrap."
+      },
+      {
+        "Name": "Mutton Seekh Kabab Roll (2 pcs)",
+        "Price": "$12.99",
+        "Description": "Tender mutton seekh kabab wrapped in a soft roll."
+      }
+    ],
+    "General": [
+      {
+        "Name": "Paneer Tikka Wrap",
+        "Price": "$10.99",
+        "Description": "Soft and creamy paneer wrapped in a delicate roll."
+      },
+      {
+        "Name": "Soya Chaap Wrap",
+        "Price": "$10.99",
+        "Description": "Savoury soya chaap wrapped in a soft roll."
+      }
+    ]
+  },
+  "BREAKFAST BITES": {
+    "General": [
+      {
+        "Name": "WEEKEND PAANI PURI",
+        "Price": "$16.99",
+        "Description": "Crunchy puris filled with flavorful water and spices."
+      },
+      {
+        "Name": "WEEKEND CHAAT PAPDI",
+        "Price": "$16.99",
+        "Description": "Crispy papdi served with a tangy and spicy chaat flavour."
+      },
+      {
+        "Name": "WEEKEND TIKKI CHAAT",
+        "Price": "$16.99",
+        "Description": "Savoury street food snack with a blend of spices and tangy flavours."
+      },
+      {
+        "Name": "MIX PRANTHA",
+        "Price": "$11.99",
+        "Description": "Flaky, crispy flatbread served with a variety of accompaniments."
+      },
+      {
+        "Name": "TIKKI CHAT",
+        "Price": "$11.99",
+        "Description": "Crunchy potato and pea fritters, pan-seared to a golden brown and served with tangy raita."
+      }
+    ]
+  },
+  "Appetizers-Veg (Indian)": {
+    "General": [
+      {
+        "Name": "Paneer 3 Way",
+        "Price": "$19.99",
+        "Description": "3 different flavored paneer cooked in clay oven."
+      },
+      {
+        "Name": "Bhatti Paneer Tikka",
+        "Price": "$19.99",
+        "Description": "Marinated paneer cooked in clay oven with TJ'secret herbs in yogurt"
+      },
+      {
+        "Name": "Paneer Malai Tikka",
+        "Price": "$19.99",
+        "Description": "Marinated paneer in creamy yogurt with light spices, cooked in clay oven."
+      },
+      {
+        "Name": "Paneer Tikka Peri Peri",
+        "Price": "$19.99",
+        "Description": "Paneer cooked in clay oven with peri peri sauce & secret spices."
+      },
+      {
+        "Name": "Paneer Achaari Tikka",
+        "Price": "$19.99",
+        "Description": "Authentic India pickle spicy marinated paneer, cooked in clay oven."
+      },
+      {
+        "Name": "Paneer Tikka Chipotle",
+        "Price": "$19.99",
+        "Description": "Paneer marinated in chipotle sauce & cooked in clay oven."
+      },
+      {
+        "Name": "Bhatti Soya Chaap",
+        "Price": "$18.99",
+        "Description": "Soya chaap marinated in a robust blend of spices, slow cooked on a traditional bhatti for a smoky, char grilled flavor."
+      },
+      {
+        "Name": "Soya Malai Chaap",
+        "Price": "$18.99",
+        "Description": "Tender soya chaap in a creamy, rich blend of malai & aromatic spices, then grilled to perfection for a luscious, melt in the mouth experience."
+      },
+      {
+        "Name": "Soya Chaap Peri Peri",
+        "Price": "$18.99",
+        "Description": "Soya chaap marinated in a zesty, spicy peri peri sauce"
+      },
+      {
+        "Name": "Soya Chaap Chipotle Tikka",
+        "Price": "$18.99",
+        "Description": "Soya Chaap marinated in a smoky, spicy chipotle sdauce, then grilled to perfection.....a flavorful fusion of Indian & Mexican tastes."
+      }
+    ],
+    "Vegetarian": [
+      {
+        "Name": "Veg Kebab Platter",
+        "Price": "$33.99",
+        "Description": "The ultimate sampler - varietes of paneer tikkas - Bhatti, Malai, Chipotle, Soya Chaaps, Dahi Kebabs"
+      }
+    ]
+  },
+  "Appetizers Non Veg (Indian)": {
+    "General": [
+      {
+        "Name": "Bhatti Murg Full",
+        "Price": "$27.99",
+        "Description": "Whole Chicken cooked in clay oven with TJ's secret herbs & spices in  yogurt."
+      },
+      {
+        "Name": "Bhatti Murg Half",
+        "Price": "$15.99",
+        "Description": "Chicken cooked in clay oven with TJ's secret herbs & spices in  yogurt."
+      },
+      {
+        "Name": "Bhatti Murg Tikka",
+        "Price": "$19.99",
+        "Description": "Boneless chicken cooked in clay oven with TJ's secret herbs & spices in yogurt."
+      },
+      {
+        "Name": "Tandoori Rainbow Trout",
+        "Price": "$29.99",
+        "Description": "Whole rainbow trout fish marinated in a blend of aromatic spices & grilled in a tandoor for a smoky flavorful delight. A must try........"
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Chicken Peri Peri Tikka",
+        "Price": "$19.99",
+        "Description": "Boneless juicy chicken marinated in a spicy peri peri"
+      },
+      {
+        "Name": "Chicken Chipotle Tikka",
+        "Price": "$19.99",
+        "Description": "Tandoor cooked boneless chicken with in house made chipotle sauce, a bold & delightful culinary experience."
+      },
+      {
+        "Name": "Chicken Achaari Tikka",
+        "Price": "$19.99",
+        "Description": "Authentic Indian spicy pickle marinated boneless chicken cooked in clay oven."
+      },
+      {
+        "Name": "Chicken Malai Tikka",
+        "Price": "$19.99",
+        "Description": "Marinated boneless chicken in creamy cheese & nuts with light spices, cooked in clay oven."
+      },
+      {
+        "Name": "Chicken Seekh Kebab",
+        "Price": "$19.99",
+        "Description": "Minced chicken cooked on skewers with chillies, ginger, garlic & Indian spices."
+      },
+      {
+        "Name": "Chicken Tangri Kebab",
+        "Price": "$19.99",
+        "Description": "Marinated Chicken drum sticks cooked in clay oven"
+      },
+      {
+        "Name": "Reshmi Fish Tikka",
+        "Price": "$19.99",
+        "Description": "Fish tikka marinated with yogurt, gram flour & chef's secret masalas, cooked in clay oven."
+      },
+      {
+        "Name": "Amritsari Fried Fish",
+        "Price": "$16.99",
+        "Description": "Authentic punjabi style deep fried fish with chef's secret family owed recipe."
+      },
+      {
+        "Name": "Mutton Seekh Kebab",
+        "Price": "$19.99",
+        "Description": "Minced goat meat infused with exotic Indian spices & herbs."
+      },
+      {
+        "Name": "Lamb Chops",
+        "Price": "$27.99",
+        "Description": "Tender juicy lamb chops seasoned with a blend of exotic Indian spices & grilled to perfection."
+      }
+    ],
+    "Vegetarian": [
+      {
+        "Name": "Non Veg Kebab Platter",
+        "Price": "$37.99",
+        "Description": "A platter of different tikkas, kebabs of Fish, chicken & goat.....a journey to heaven"
+      }
+    ]
+  },
+  "Appetizers Hakka Chinese": {
+    "General": [
+      {
+        "Name": "Chilli Potatoes",
+        "Price": "$12.99",
+        "Description": "Crispy potatoes tossed in spicy, tangy sauce with bell peppers & onions, offering a bold & flavorful snack."
+      },
+      {
+        "Name": "Honey Chilli Potatoes",
+        "Price": "$14.99",
+        "Description": "Crispy potatoes coated in a sweet & spicy sauce with a hint of honey, garnished with scallions for a perfect balace of flavors."
+      },
+      {
+        "Name": "Chilli Paneer Dry",
+        "Price": "$17.99",
+        "Description": "Crispy paneer cubes stir fried with peppers, onions, ginger, garlic & spicy tangy sauce for a crisp & flavorful bite."
+      },
+      {
+        "Name": "Gobhi Manchrian Dry",
+        "Price": "$17.99",
+        "Description": "Crispy cauliflower florets tossed in a spicy, sourish sauce served without gravy for a bold & crunchy treat."
+      },
+      {
+        "Name": "Gobhi 65",
+        "Price": "$19.99",
+        "Description": "Spicy deep fried cauliflower florets coated in tangy blend of Indian spices & herbs, giving a flavorful snack with a fiery kick."
+      },
+      {
+        "Name": "Mushroom Chilli Dry",
+        "Price": "$18.99",
+        "Description": "Crispy stir fried mushrooms tossed with capsicums, onions & chilly sauce, creating a punchy snack."
+      },
+      {
+        "Name": "Shaadi waale Noodles",
+        "Price": "$15.99",
+        "Description": "Veg noodles make with authentic Indian catering style, reminiscent of the festive, rich flavors of a wedding feast."
+      },
+      {
+        "Name": "Manchurian Noodles",
+        "Price": "$15.99",
+        "Description": "Sauteed veggie balls & chowmein blended together."
+      },
+      {
+        "Name": "Schezwan Noodles",
+        "Price": "$15.99",
+        "Description": "Sauteed veggies & chowmein blended together with schezwan sauce."
+      }
+    ],
+    "Vegetarian": [
+      {
+        "Name": "Veg Spring Roll",
+        "Price": "$11.99",
+        "Description": "Spring roll wrapped with noodles & vegetables..... Delhi cart style."
+      },
+      {
+        "Name": "Veg Mancuhrian Dry",
+        "Price": "$17.99",
+        "Description": "Crispy vegetables balls simmered in tangy, savory sauce with a blend of spices & a touch of sweetness."
+      },
+      {
+        "Name": "Veg Hakka Noodles",
+        "Price": "$15.99",
+        "Description": "Sauteed veggies & chowmein blended in home made sauce, offering a satisfying Asian inspired dish."
+      },
+      {
+        "Name": "Chicken Spring Roll",
+        "Price": "$13.99",
+        "Description": "Spring roll filled with noodles, chicken & vegetables."
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Chicken Lollipop",
+        "Price": "$17.99",
+        "Description": "Crispy deep fried chicken wings with the meat pulled back to resemble a lollipop, coated in a tangy sauce for a delicious fun appetizer."
+      },
+      {
+        "Name": "Honey Garlic Chicken Dry",
+        "Price": "$19.99",
+        "Description": "Boneless chicken cooked in sauce make with honey, garlic & chillies."
+      },
+      {
+        "Name": "Chilli Chicken Dry",
+        "Price": "$18.99",
+        "Description": "Crispy chicken pieces stir fried with peppers, onions, ginger, garlic & spicy, tangy sauce for a crisp & flavorful bite."
+      },
+      {
+        "Name": "Chicken 65",
+        "Price": "$19.99",
+        "Description": "Tender chicken pieces marinated in a tantalizing blend of Indian spices & herbs then deep fried to golden perfection."
+      },
+      {
+        "Name": "Chilli Fish Dry",
+        "Price": "$18.99",
+        "Description": "Crispy fish tossed with peppers, onions, ginger, garlic & in house sauces, making it a mouth watering dish."
+      },
+      {
+        "Name": "Honey Garlic Fish Dry",
+        "Price": "$18.99",
+        "Description": "Fish cooked  in sauce make with honey, garlic & chillies."
+      },
+      {
+        "Name": "Chicken Hakka Noodles",
+        "Price": "$16.99",
+        "Description": "Sauteed chicken, veggies & chowmein blended in home made sauce......its a hearty meal."
+      }
+    ]
+  },
+  "Starter Non-Veg Indian": {
+    "General": [
+      {
+        "Name": "Bhatti Murgh Full",
+        "Price": "$27.99",
+        "Description": "Whole Chicken cooked in clay oven with TJ's secret herbs & spices in yogurt."
+      },
+      {
+        "Name": "Bhatti Murgh Half",
+        "Price": "$15.99",
+        "Description": "Chicken cooked in clay oven with TJ's secret herbs & spices in yogurt."
+      },
+      {
+        "Name": "Bhatti Murgh Tikka",
+        "Price": "$19.99",
+        "Description": "Boneless chicken reserved overnight in a yogurt marinade first cooked in the tandoor and then finished on the Bhatti or open-fire."
+      },
+      {
+        "Name": "Tangdi Kebab",
+        "Price": "$19.99",
+        "Description": "Legs of chicken, reserved overnight in a yoghurt marinade and finished in Tandoor."
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Chicken Seekh Kebab Classic",
+        "Price": "$19.99",
+        "Description": "Traditional seekh of chicken mince with the singing flavours of house spice blend, coriander, mint and spring onions."
+      },
+      {
+        "Name": "Chipotle Fish Tikka",
+        "Price": "$19.99",
+        "Description": "Tandoori fish in chipotle sauce."
+      },
+      {
+        "Name": "Mutton Kebab Tikka Junction",
+        "Price": "$16.99",
+        "Description": "Chipotle Seekh / Peri Peri Seekh."
+      },
+      {
+        "Name": "Chicken Achari Tikka",
+        "Price": "$19.99",
+        "Description": "Soft tender pieces of chicken bathed in pickling spices (Achari masala) & yogurt marinade."
+      },
+      {
+        "Name": "Chipotle Chicken Tikka",
+        "Price": "$19.99",
+        "Description": "Boneless chicken cooked in clay oven with home made chipotle sauce & secret spices"
+      },
+      {
+        "Name": "Achari Fish Tikka",
+        "Price": "$19.99",
+        "Description": "Authentic Indian spicy pickle marinated fish cooked in clay oven"
+      },
+      {
+        "Name": "Chicken Kebab Tikka Junction",
+        "Price": "$15.99",
+        "Description": "Chipotle Seekh / Peri Peri Seekh."
+      }
+    ]
+  },
+  "Tikka Bites": {
+    "General": [
+      {
+        "Name": "Paani Puri",
+        "Price": "$10.99",
+        "Description": "Classic Mumbai style gol gappas. Love at first bite."
+      }
+    ]
+  },
+  "Tikka Junction Special": {
+    "Non-Vegetarian": [
+      {
+        "Name": "Chicken Tikka Sharabian Da",
+        "Price": "$19.99",
+        "Description": "Tandoori Chicken tikka with special tawa gravy"
+      },
+      {
+        "Name": "Chicken Seekh Sharabian Da",
+        "Price": "$19.99",
+        "Description": "Seekh kabab with special tawa gravy"
+      },
+      {
+        "Name": "Mutton Seekh Sharabian Da",
+        "Price": "$20.99",
+        "Description": "Mutton Seekh Kabab in Tj's special tawa gravy"
+      }
+    ],
+    "General": [
+      {
+        "Name": "Paneer Tikka Sharabian Da",
+        "Price": "$19.99",
+        "Description": "Tandoor cooked, paneer tikka tossed in tawa gravy"
+      },
+      {
+        "Name": "Soya Chaap Sharabian Da",
+        "Price": "$19.99",
+        "Description": "Tandoori soya chaap tossed at tawa with tomatoes & creamy gravy"
+      }
+    ]
+  },
+  "Chef's Special": {
+    "General": [
+      {
+        "Name": "Soya Chaap Sharabian Di",
+        "Price": "$20.99",
+        "Description": "Tandoori soya chaap tossed in house blend special tawa gravy finished with dust of spiced masala mix."
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Chicken Seekh Sharabian Di",
+        "Price": "$20.99",
+        "Description": "Seekh kebab in house blend special tawa gravy finished with dust of spiced masala mix."
+      },
+      {
+        "Name": "Mutton Seekh Sharabian Di",
+        "Price": "$21.99",
+        "Description": "Mutton seekh kebab in house blend special tawa gravy finished with dust of spiced masala mix."
+      }
+    ]
+  },
+  "Veg Indo-Chinese": {
+    "Vegetarian": [
+      {
+        "Name": "Veg Chilly Momos",
+        "Price": "$17.99",
+        "Description": "Pan-fried Veg Dumplings tossed in savoury sauce with coloured peppers, onions, and Chilly."
+      },
+      {
+        "Name": "Veg Manchurian Dry",
+        "Price": "$17.99",
+        "Description": "Fried veg balls tossed in the spicy, sweet & tangy Manchurian sauce."
+      }
+    ],
+    "General": [
+      {
+        "Name": "Chilly Paneer Dry",
+        "Price": "$17.99",
+        "Description": "Cubes of pan-fried cottage cheese are coated in a savory sauce and then tossed with coloured peppers and onions."
+      },
+      {
+        "Name": "Chilly Paneer Gravy",
+        "Price": "$17.99",
+        "Description": "Cubes of pan-fried cottage cheese are coated in a semi-dry savory sauce and then tossed with colored peppers and onions."
+      },
+      {
+        "Name": "Manchurian 65",
+        "Price": "$17.99",
+        "Description": "Deep fried veg balls & tossed in in-house indian spices and sauces."
+      },
+      {
+        "Name": "Fries",
+        "Price": "$9.99",
+        "Description": "Just salted tastes well!!!!"
+      },
+      {
+        "Name": "Honey Chilli Paneer",
+        "Price": "$15.99",
+        "Description": "Lightly battered crispy Potatoes coated with tomato chilli sauce, honey and a mixture of garlic, vinegar, and salt."
+      },
+      {
+        "Name": "Honey Chilli Mushrooms",
+        "Price": "$15.99",
+        "Description": "Lightly battered crispy mushrooms coated with tomato chilli sauce, honey and a mixture of garlic, vinegar, and salt."
+      },
+      {
+        "Name": "Gobhi Manchurian Dry",
+        "Price": "$14.99",
+        "Description": "Deep Fried Cauliflower tossed in home made Manchurian sauce."
+      },
+      {
+        "Name": "Chilly Mushrooms",
+        "Price": "$14.99",
+        "Description": "Pan fried Mushrooms coated in savoury sauce and tossed with bell pepper & onion."
+      },
+      {
+        "Name": "Hot Garlic Mushrooms",
+        "Price": "$14.99",
+        "Description": "Coated Mushrooms tossed with capsicum, onions in hot garlic sauce"
+      }
+    ]
+  },
+  "Veg Indo Chinese": {
+    "Vegetarian": [
+      {
+        "Name": "Veg Manchurian",
+        "Price": "$15.99",
+        "Description": "Fried veg balls tossed in the spicy, sweet, tangy in - house manchurian sauce."
+      },
+      {
+        "Name": "Veg Manchurian - 65",
+        "Price": "$16.99",
+        "Description": "Deep fried veg balls wok - tossed in in - house indian spices and sauces."
+      }
+    ],
+    "General": [
+      {
+        "Name": "Honey Chilli Station",
+        "Price": "$16.99",
+        "Description": "Lightly battered crispy protein coated with tomato chilli sauce, honey and a mixture of garlic, vinegar, and salt."
+      },
+      {
+        "Name": "Gobhi - 65",
+        "Price": "$16.99",
+        "Description": "Fried cauliflower tossed in indian spices and sauces."
+      },
+      {
+        "Name": "Chilli Mushrooms",
+        "Price": "$15.99",
+        "Description": "Pan fried mushrooms coated in savory sauce and tossed with bell pepper and onion."
+      }
+    ]
+  },
+  "Non-Veg Indo Chinese": {
+    "Non-Vegetarian": [
+      {
+        "Name": "Chilly Chicken Dry",
+        "Price": "$18.99",
+        "Description": "Cubes of pan-fried boneless chicken are coated in a semi dry savoury sauce and then tossed with coloured peppers and onions."
+      },
+      {
+        "Name": "Chilly Chicken Gravy",
+        "Price": "$19.99",
+        "Description": "Cubes of pan-fried boneless chicken are coated in a semi dry savoury sauce and then tossed with coloured peppers and onions served with gravy."
+      },
+      {
+        "Name": "Chilly Fish Dry",
+        "Price": "$19.99",
+        "Description": "Crispy fish fillet lightly tossed in a spicy chilli sauce with coloured peppers, and onions."
+      },
+      {
+        "Name": "Chicken Manchurian dry",
+        "Price": "$19.99",
+        "Description": "Fried chicken balls tossed in manchurian sauces"
+      },
+      {
+        "Name": "Chicken Manchurian gravy",
+        "Price": "$19.99",
+        "Description": "Fried chicken balls tossed in sauces and served with manchurian"
+      },
+      {
+        "Name": "Chicken Chilly Momos",
+        "Price": "$17.99",
+        "Description": "Pan fried Chicken Dumplings tossed in savoury sauce with coloured peppers, onions, and chillies."
+      },
+      {
+        "Name": "Chicken Drums of Heaven",
+        "Price": "$19.99",
+        "Description": "Chicken lollipop deep fried wok-tossed with chop veggies & Chinese in house sauces."
+      },
+      {
+        "Name": "Mutton Chilli Kebab Dry",
+        "Price": "$20.99",
+        "Description": "Tandoori Cooked Kebabs tossed in Chilli Sauce."
+      }
+    ]
+  },
+  "Non Veg Indo Chinese": {
+    "Non-Vegetarian": [
+      {
+        "Name": "Chilli Chicken",
+        "Price": "$16.99",
+        "Description": "Cubes of pan - fried boneless chicken are coated in a semi dry savoury sauce and then tossed with coloured peppers and onions."
+      },
+      {
+        "Name": "Fried Chicken Lolipops",
+        "Price": "$16.99",
+        "Description": "Frenched chicken drumsticks marinated in spicy house blend and then batter fried and finished with Indo Chinese spice mix."
+      },
+      {
+        "Name": "Chicken Manchurian",
+        "Price": "$16.99",
+        "Description": "Fried chicken tossed in homemade manchurian sauce."
+      },
+      {
+        "Name": "Chicken - 65",
+        "Price": "$17.99",
+        "Description": "Chicken balls deep fried wok - tossed with chop veggies and Chinese in house sauce."
+      },
+      {
+        "Name": "Chicken Spring Rolls",
+        "Price": "$15.99",
+        "Description": "Deep - fried to crispy rolls filled with chicken and stir - fried spiced noodles served with dipping sauce."
+      }
+    ]
+  },
+  "Veg Main Indian": {
+    "General": [
+      {
+        "Name": "Dal Makhani",
+        "Price": "$19.99",
+        "Description": "Slow cooked black lentils in a creamy, buttery tomato sauce, enriched with aromatic spices."
+      },
+      {
+        "Name": "Dal Tadka",
+        "Price": "$17.99",
+        "Description": "Yellow split lentil cooked & tempered with tomatoes, onions, ginger, garlic & green chillies"
+      },
+      {
+        "Name": "Haandi Dal",
+        "Price": "$17.99",
+        "Description": "Handi Daal is a flavorful lentil dish simmered with onions, tomatoes, ginger, and garlic, offering a rich and hearty taste without the addition of cream."
+      },
+      {
+        "Name": "Paneer  Butter Masala",
+        "Price": "$19.99",
+        "Description": "Cottage cheese cooked with tomatoes, onions & capsicum in chef's secret flavorful gravy"
+      },
+      {
+        "Name": "Paneer Methi Malai",
+        "Price": "$19.99",
+        "Description": "Paneer & fenugreek cooked in mild flavorful gravy."
+      },
+      {
+        "Name": "Paneer Lababdar",
+        "Price": "$19.99",
+        "Description": "Paneer dipped in sauce make with onions, tomatoes & aromatic spices."
+      },
+      {
+        "Name": "Tawa Paneer",
+        "Price": "$19.99",
+        "Description": "Paneer cooked with tawa gravy made with onions, tomatoes, ginger, garlic & spices."
+      },
+      {
+        "Name": "Palak Paneer",
+        "Price": "$19.99",
+        "Description": "Soft paneer cubes simmered in a rich & creamy spinach gravy, delicately spiced for a perfect blend of flavour."
+      },
+      {
+        "Name": "Aloo Gobhi",
+        "Price": "$18.99",
+        "Description": "A classic Indian dish of tender potatoes & cauliflower cooked with spices, tomatoes & herbs, creating a flavorful dish."
+      },
+      {
+        "Name": "Baingan Bharta",
+        "Price": "$19.99",
+        "Description": "Clay oven roasted eggplant cooked with onions. tomatoes, kashmiri chillies, garlic & ginger."
+      },
+      {
+        "Name": "Mushroom Do Pyaza",
+        "Price": "$19.99",
+        "Description": "Juicy mushrooms sauteed with double the onions, cooked in a flavorful gravy with a blend of spices."
+      },
+      {
+        "Name": "Palak Mushroom",
+        "Price": "$19.99",
+        "Description": "Mushrooms sauteed & cooked in a flavorful spinach gravy seasoned with aromatic spices."
+      },
+      {
+        "Name": "Shahi Soya Chaap Makhani",
+        "Price": "$18.99",
+        "Description": "Tender soya chaap simmered in a velvety buttery tomato sauce infused with aromatic spices & a hint of cream."
+      },
+      {
+        "Name": "Tawa Chaap",
+        "Price": "$18.99",
+        "Description": "A very famous North Indian dish, marinated with tandoor masala, well done in tandoor & final touch with hot tawa masala."
+      },
+      {
+        "Name": "Soya Chaap Lababdar",
+        "Price": "$18.99",
+        "Description": "Succulent soya chaap cooked in rich, creamy tomato gravy with royal aromatic spices."
+      }
+    ],
+    "Vegetarian": [
+      {
+        "Name": "Mix Veg",
+        "Price": "$19.99",
+        "Description": "Seasonal veggies cooked with oions, tomatoes & spices."
+      }
+    ]
+  },
+  "Veg Main - Course": {
+    "General": [
+      {
+        "Name": "Kadhai Paneer",
+        "Price": "$19.99",
+        "Description": "Pieces of cottage cheese cooked with bell pepper and tomatoes, accentuated with coriander seeds and freshly pound black peppercorns and draped in a creamy tomato gravy."
+      },
+      {
+        "Name": "Dal Bukhara",
+        "Price": "$20.99",
+        "Description": "Delicacy of whole urad dal, simmered overnight with a trace of fenugreek, finished with tomato puree and cream, tempered with clarified butter."
+      },
+      {
+        "Name": "Makhani Malai Kofta",
+        "Price": "$19.99",
+        "Description": "Fried balls of cottage cheese with stuffing of khoya and cashew nuts, cooked with white and yellow gravy."
+      },
+      {
+        "Name": "Paneer Makhani (Shahi Paneer)",
+        "Price": "$19.99",
+        "Description": "Cottage cheese simmered in satin smooth tomato gravy, rich in cashew and made piquant with dried fenugreek."
+      },
+      {
+        "Name": "Bhindi Do Pyaza",
+        "Price": "$19.99",
+        "Description": "Magical combination of the crunchy sweetness of okra and the delectable fragrance of fresh spices and tomato."
+      },
+      {
+        "Name": "Pindi Cholle",
+        "Price": "$19.99",
+        "Description": "Classic Punjabi delicacy curry made with soaked chickpeas and blend of spices finished with ginger and coriander."
+      }
+    ]
+  },
+  "Non-Veg Main Indian": {
+    "Non-Vegetarian": [
+      {
+        "Name": "Butter Chicken",
+        "Price": "$19.99",
+        "Description": "Clay oven cooked chicken dipped in old Delhi style classic tangy sauce made with tomatoes, onions & cashews."
+      },
+      {
+        "Name": "Butter Chicken Delhi Style",
+        "Price": "$19.99",
+        "Description": "Tandoor cooked bone in chickencooked in tangy tomatoes base gravy"
+      },
+      {
+        "Name": "Kadhai Chicken",
+        "Price": "$19.99",
+        "Description": "Chicken cooked in Chef's secret gravy made with tomatoes, onions, capsicum, cashews & secret hand made spices."
+      },
+      {
+        "Name": "Rara Chicken",
+        "Price": "$20.99",
+        "Description": "A hearty dish featuring succulent chicken cooked with minced meat in a robust, spiced gravy, offering a perfect blend of textures & flavors."
+      },
+      {
+        "Name": "Tawa Chicken",
+        "Price": "$19.99",
+        "Description": "Chicken tikka cooked with gravy made with onions, tomatoes, ginger, garlic, green chillies & spices."
+      },
+      {
+        "Name": "Chicken Butter Masala",
+        "Price": "$20.99",
+        "Description": "Tender grilled chicken chunks smothered in a creamy, spiced tomato gravy for a perfect indulgence.\""
+      },
+      {
+        "Name": "Chicken Lababdar",
+        "Price": "$19.99",
+        "Description": "Tandoor cooked chicken simmered in sauce made with onions, tomatoes & aromatic spices."
+      },
+      {
+        "Name": "Methi Chicken",
+        "Price": "$19.99",
+        "Description": "Roasted chicken dipped in sauce made with fenugreek, tomatoes & cream."
+      },
+      {
+        "Name": "TJ Chicken Curry",
+        "Price": "$19.99",
+        "Description": "Chicken with bones cooked in a sauce made with aromatic whole spices."
+      },
+      {
+        "Name": "Palak Chicken",
+        "Price": "$19.99",
+        "Description": "Spinach cooked with onions, tomatoes and chicken."
+      },
+      {
+        "Name": "Mutton Curry",
+        "Price": "$22.99",
+        "Description": "Goat meat slowly cooked in a rich spiced gravy with a blend of aromatic spices."
+      },
+      {
+        "Name": "Rara Mutton",
+        "Price": "$22.99",
+        "Description": "Tender mutton npieces cooked with spiced minced meat in a rich flavorful gravy, delivering a perfect combination of texture & deep flavour."
+      },
+      {
+        "Name": "TJ Mutton Roganjosh",
+        "Price": "$22.99",
+        "Description": "Tender mutton pieces simmered in a rich, aromatic gravy made with kashmiri spices, hint of saffron, its a deeply flavorful traditional dish."
+      }
+    ]
+  },
+  "Non - Veg Main Course": {
+    "Non-Vegetarian": [
+      {
+        "Name": "Butter Chicken Dil Walon Ka (Delhi Style)",
+        "Price": "$20.99",
+        "Description": "Chef special old traditional Delhi style juicy bones of chicken."
+      }
+    ],
+    "General": [
+      {
+        "Name": "Murgh Makhani (Boneless)",
+        "Price": "$20.99",
+        "Description": "Chicken - tikka, simmered in satin smooth tomato gravy, rich in cashew and made piquant with dried fenugreek."
+      }
+    ]
+  },
+  "Main Course Hakka Chinese": {
+    "General": [
+      {
+        "Name": "Chilli Paneer Gravy",
+        "Price": "$17.99",
+        "Description": "Crispy paneer cubes stir fried with peppers, onions, ginger, garlic & spicy tangy sauce for a crisp & flavorful bite."
+      },
+      {
+        "Name": "Soya Chilli Gravy",
+        "Price": "$17.99",
+        "Description": "Tender soya chunks cooked in spicy, tangy sauce with bell peppers, onions offering a flavorful & satisfying dish."
+      },
+      {
+        "Name": "Paneer Hot Garlic with Gravy",
+        "Price": "$17.99",
+        "Description": "Cubes of paneer stir fried in a zesty garlic sauce with a hint of spice"
+      },
+      {
+        "Name": "Hot Garlic Mushroom with Gravy",
+        "Price": "$17.99",
+        "Description": "Crispy mushrooms stir fried in spicy garlic sauce with a hint of tanginess, offering a bold & flavorful kick."
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Chilli Chicken Gravy",
+        "Price": "$18.99",
+        "Description": "Crispy chicken pieces stir fried with peppers, onions, ginger, garlic & spicy, tangy sauce for a crisp and flavorful bite.\u200b"
+      },
+      {
+        "Name": "Ginger Chicken with Gravy",
+        "Price": "$18.99",
+        "Description": "Tender chicken pieces cooked in fragrant spicy ginger sauce with a blend of aromatic spices."
+      }
+    ],
+    "Vegetarian": [
+      {
+        "Name": "Veg Manchurian Gravy",
+        "Price": "$17.99",
+        "Description": "Crispy vegetable balls simmered in home made tangy sauce with a blend of spices & a touch bof sweetness."
+      }
+    ]
+  },
+  "Indian Bread (Roti / Naan)": {
+    "General": [
+      {
+        "Name": "Roomali Roti",
+        "Price": "$6.99",
+        "Description": "Soft, hand-stretched roomali roti, cooked to a delicate crisp on a tava, with a hint of ghee and sesame seeds."
+      },
+      {
+        "Name": "Plain Naan",
+        "Price": "$3.99",
+        "Description": "Soft, lightly buttered naan bread, cooked to a golden crisp in a traditional tandoor oven."
+      },
+      {
+        "Name": "Butter Naan",
+        "Price": "$4.99",
+        "Description": "Soft, buttery naan bread, hand-kneaded and cooked to perfection in a tandoor oven, infused with aromatic spices."
+      },
+      {
+        "Name": "Garlic Naan",
+        "Price": "$5.99",
+        "Description": "Soft, buttery naan bread infused with aromatic garlic and hand-kneaded to a delicate, slightly charred crust."
+      },
+      {
+        "Name": "Masala Naan",
+        "Price": "$5.99",
+        "Description": "Soft, buttery naan bread, hand-kneaded and cooked to perfection in a tandoor oven, infused with aromatic spices."
+      },
+      {
+        "Name": "Tandoori Roti",
+        "Price": "$3.99",
+        "Description": "Freshly baked tandoori roti, soft and slightly charred, infused with the subtle flavors of ghee and aromatic spices."
+      },
+      {
+        "Name": "Layered Butter Naan",
+        "Price": "$5.99",
+        "Description": "Flaky, buttery naan layered with melted ghee and crispy edges, cooked to perfection in a traditional tandoor oven."
+      },
+      {
+        "Name": "Pyaaz Mirchi Roti",
+        "Price": "$5.99",
+        "Description": "Soft, hand-stretched roti infused with the subtle sweetness of caramelized onions and a hint of smoky spices."
+      },
+      {
+        "Name": "Lachha Paratha",
+        "Price": "$5.99",
+        "Description": "Flaky, layered Lachha Paratha, cooked to a golden crisp in a tandoor oven with ghee and butter."
+      },
+      {
+        "Name": "Amritsari Kulcha with Pindi Chole",
+        "Price": "$13.99",
+        "Description": "Soft, buttery kulcha bread, hand-kneaded and cooked to a golden crisp in a clay oven, served with a hint of ghee."
+      },
+      {
+        "Name": "Keema Naan with Gravy",
+        "Price": "$14.99",
+        "Description": "Flaky, buttery keema naan bread, cooked to a golden crisp in a tandoor oven, infused with aromatic spices."
+      },
+      {
+        "Name": "Jalapeno/Cheese Naan",
+        "Price": "$7.99",
+        "Description": "Flaky, buttery naan bread infused with the subtle heat of jalapenos and melted cheese, cooked to a crispy perfection."
+      },
+      {
+        "Name": "Missi Roti",
+        "Price": "$5.99",
+        "Description": "Soft, buttery missi roti, hand-rolled and cooked to a golden crisp in a traditional tava oven."
+      }
+    ]
+  },
+  "Indian Breads (Roti and Naan)": {
+    "General": [
+      {
+        "Name": "Rumali Roti",
+        "Price": "$4.99",
+        "Description": "Thin, soft, and lightly puffed flatbread."
+      },
+      {
+        "Name": "Latcha Paratha",
+        "Price": "$5.99",
+        "Description": "Soft, layered flatbread."
+      },
+      {
+        "Name": "Jalapino and Cheese Naan",
+        "Price": "$7.99",
+        "Description": "Soft, buttery naan infused with jalapeno peppers and melted cheese."
+      }
+    ]
+  },
+  "Add Ons": {
+    "General": [
+      {
+        "Name": "Amritsari Kulcha",
+        "Price": "$7.99",
+        "Description": "Traditional Indian leavened flatbread."
+      },
+      {
+        "Name": "Keema Naan",
+        "Price": "$7.99",
+        "Description": "Spiced minced lamb filling served with naan bread."
+      },
+      {
+        "Name": "Extra Bun",
+        "Price": "$2.99",
+        "Description": "Additional bun."
+      }
+    ]
+  },
+  "Rice/Biryanis": {
+    "Vegetarian": [
+      {
+        "Name": "Veg Fried Rice",
+        "Price": "$15.99",
+        "Description": "Saffron-infused jasmine rice, wok-cooked with vegetables and a hint of soy sauce, served with a sprinkle of toasted sesame seeds."
+      },
+      {
+        "Name": "Manchurian Fried Rice",
+        "Price": "$15.99",
+        "Description": "Fluffy jasmine rice, wok-stirred with savory soy sauce, succulent vegetables, and crispy fried noodles."
+      },
+      {
+        "Name": "Chicken Fried Rice",
+        "Price": "$16.99",
+        "Description": "Fluffy jasmine rice, wok-cooked with savory chicken, vegetables, and a hint of soy sauce, served steaming hot."
+      },
+      {
+        "Name": "Schezwan Fried Rice",
+        "Price": "$16.99",
+        "Description": "Fluffy jasmine rice, stir-fried with savory Szechuan spices, scallions, and tender vegetables, served hot and aromatic."
+      },
+      {
+        "Name": "Tandoori Veg Rice",
+        "Price": "$13.99",
+        "Description": "Saffron-infused basmati rice cooked in a tandoor oven with aromatic spices and a hint of cardamom."
+      },
+      {
+        "Name": "Veg Biryani",
+        "Price": "$15.99",
+        "Description": "Saffron-infused basmati rice, cooked with aromatic spices and slow-cooked to a fluffy perfection, layered with tender vegetables."
+      }
+    ],
+    "General": [
+      {
+        "Name": "Steam Rice",
+        "Price": "$9.99",
+        "Description": "Fluffy Japanese short-grain rice, cooked to perfection with a touch of sesame oil and subtle sweetness."
+      },
+      {
+        "Name": "Jeera Rice",
+        "Price": "$11.99",
+        "Description": "Fluffy jeera rice, cooked with cumin seeds and aromatic spices, served with a hint of warm, earthy flavor."
+      },
+      {
+        "Name": "Goat Biryani",
+        "Price": "$18.99",
+        "Description": "Saffron-infused basmati rice, slow-cooked with tender goat meat and aromatic spices, served with a hint of cardamom and cinnamon."
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Chicken Biryani",
+        "Price": "$16.99",
+        "Description": "Saffron-infused basmati rice, cooked with aromatic spices and tender chicken, layered to perfection in a rich, flavorful biryani."
+      }
+    ]
+  },
+  "Rice & Biryani": {
+    "Non-Vegetarian": [
+      {
+        "Name": "Schezwen Noodles Chicken",
+        "Price": "$16.99",
+        "Description": "Indo-Chinese style stir-fried noodles tossed in spicy schezwan sauce and coloured peppers & chicken."
+      },
+      {
+        "Name": "Hakka Noodles Chicken",
+        "Price": "$16.99",
+        "Description": "Indo-Chinese style stir-fried noodles with veggies, chicken and house blend spicy sauce."
+      },
+      {
+        "Name": "Mutton Biryani",
+        "Price": "$18.99",
+        "Description": "Delicate goat braised with masala made rich & combined with Saffron hued basmati rice."
+      }
+    ],
+    "General": [
+      {
+        "Name": "Murgh Biryani",
+        "Price": "$16.99",
+        "Description": "Tender chicken braised with masala made rich & combined with Saffron hued basmati rice."
+      }
+    ]
+  },
+  "Rice, Biryani and Noodles": {
+    "General": [
+      {
+        "Name": "Hakka Noodles",
+        "Price": "$14.99",
+        "Description": "Indo - Chinese style stir - fried noodles with house blend spicy sauce."
+      },
+      {
+        "Name": "Singapori Fried Rice",
+        "Price": "$14.99",
+        "Description": "Chinese style fried rice tossed in spices like ginger, garlic, and chillies."
+      },
+      {
+        "Name": "Tandoori Style Rice",
+        "Price": "$14.99",
+        "Description": "Hakka style rice prepared in chipotle tandoori sauce."
+      },
+      {
+        "Name": "Singapori Noodles",
+        "Price": "$14.99",
+        "Description": "Chinese style wok - tossed noodles in spices like ginger, garlic and chillies."
+      }
+    ],
+    "Vegetarian": [
+      {
+        "Name": "Chilli Garlic Noodles",
+        "Price": "$14.99",
+        "Description": "Indo - Chinese style noodles wok - tossed with lots of garlic and assorted vegetables, soya sauce and protein of your choice."
+      },
+      {
+        "Name": "Fried Rice",
+        "Price": "$14.99",
+        "Description": "Indo - Chinese style stir fried rice with assorted vegetables, soya sauce and protein of your choice."
+      },
+      {
+        "Name": "Chilli Garlic Fried Rice",
+        "Price": "$14.99",
+        "Description": "Indo - Chinese style stir fried rice with lots of garlic and assorted vegetables, soya sauce and protein of your choice."
+      }
+    ]
+  },
+  "Salad and Raita": {
+    "General": [
+      {
+        "Name": "Plain Curd",
+        "Price": "$2.99",
+        "Description": "A refreshing side of plain yogurt."
+      }
+    ]
+  },
+  "Raita / Salad / Desserts": {
+    "General": [
+      {
+        "Name": "Boondi Raita",
+        "Price": "$4.99",
+        "Description": "Crisp fried boondi dumplings suspended in creamy yogurt, infused with the subtle sweetness of cucumber and cumin."
+      },
+      {
+        "Name": "Plain Raita",
+        "Price": "$4.99",
+        "Description": "Creamy yogurt infused with the subtle tang of fresh cucumber, gently seasoned with cumin and coriander."
+      },
+      {
+        "Name": "Cucumber Raita",
+        "Price": "$5.99",
+        "Description": "Crisp cucumber chunks infused in a creamy yogurt mixture, finished with a hint of cumin and coriander."
+      },
+      {
+        "Name": "Fresh Green Salad",
+        "Price": "$4.99",
+        "Description": "A crisp mix of locally sourced baby greens, tossed with a zesty lemon vinaigrette dressing."
+      },
+      {
+        "Name": "Gulab Jamun Vanila Ice cream Cake",
+        "Price": "$24.99",
+        "Description": "Soft, fluffy gulab jamun dumplings layered with creamy vanilla ice cream and caramelized sugar syrup."
+      },
+      {
+        "Name": "Gulab Jamun",
+        "Price": "$5.99",
+        "Description": "Soft, pillowy dumplings made from milk solids, deep-fried to perfection and soaked in sweet rosewater syrup."
+      },
+      {
+        "Name": "Gulkand Kheer",
+        "Price": "$7.99",
+        "Description": "A rich and creamy rice pudding infused with the sweet essence of rose petals and cardamom."
+      },
+      {
+        "Name": "Jaipuri Falooda",
+        "Price": "$9.99",
+        "Description": "Velvety falooda noodles infused with rosewater and cardamom, served with creamy vermicelli and a drizzle of honey."
+      },
+      {
+        "Name": "Ice Cream",
+        "Price": "$6.99",
+        "Description": "Mango/Vanila/Chocolate"
+      },
+      {
+        "Name": "Nargisi Jamun with Rabdi",
+        "Price": "$12.99",
+        "Description": "Soft, pillowy Nargisi jamun dumplings, infused with saffron and cardamom, served in a rich, velvety rabdi sauce."
+      }
+    ],
+    "Vegetarian": [
+      {
+        "Name": "Mix veg Raita",
+        "Price": "$5.99",
+        "Description": "A delicate blend of fresh vegetables, yogurt, and spices, expertly tempered to create a creamy and soothing side dish."
+      }
+    ]
+  },
+  "Desserts": {
+    "General": [
+      {
+        "Name": "Rasmalai",
+        "Price": "$5.99",
+        "Description": "Dumplings made from cottage cheese soaked in sweetened, thickened milk delicately flavoured with cardamom."
+      },
+      {
+        "Name": "Gajar Ka Halwa",
+        "Price": "$6.99",
+        "Description": "Rich, creamy pudding made with carrots."
+      },
+      {
+        "Name": "TJ Special Kheer",
+        "Price": "$6.99",
+        "Description": "Dessert made from slow - cooked rice, milk, and sugar, flavoured with rose, pistachios served chilled."
+      }
+    ]
+  },
+  "Iced Tea": {
+    "General": [
+      {
+        "Name": "Mango & Peach",
+        "Price": "$7.99",
+        "Description": "Fresh mango and ripe peaches blend with soothing green tea, infused with a hint of citrus and a touch of sweetness."
+      },
+      {
+        "Name": "Bubblegum Iced Tea",
+        "Price": "$8.99",
+        "Description": "Brewed with organic green tea leaves and infused with sweet bubblegum essence, served over ice."
+      },
+      {
+        "Name": "Redbull Iced Tea",
+        "Price": "$9.99",
+        "Description": "Brewed with high-quality black tea leaves and a hint of Red Bull energy drink, served over ice."
+      }
+    ]
+  },
+  "Cold Coffee": {
+    "General": [
+      {
+        "Name": "Classic Cold Brew",
+        "Price": "$12.99",
+        "Description": "Rich, velvety cold brew coffee made from small-batch, expertly roasted beans, steeped for 24 hours."
+      },
+      {
+        "Name": "Cafe Mocha",
+        "Price": "$12.99",
+        "Description": "Rich espresso, velvety steamed milk, and a hint of chocolate syrup come together in perfect harmony."
+      },
+      {
+        "Name": "Tiramisu Cold Brew",
+        "Price": "$12.99",
+        "Description": "Rich cold brew coffee infused with velvety mascarpone and espresso-soaked ladyfingers."
+      }
+    ]
+  },
+  "Pop and Juices": {
+    "General": [
+      {
+        "Name": "Perrier",
+        "Price": "$2.99",
+        "Description": "Freshly squeezed and served chilled, our Perrier is a crisp, citrusy delight with a hint of effervescence."
+      },
+      {
+        "Name": "Orange Crush",
+        "Price": "$2.99",
+        "Description": "Freshly squeezed orange juice, bursting with citrus flavor and a hint of sweetness."
+      }
+    ]
+  },
+  "Beverages": {
+    "General": [
+      {
+        "Name": "Water Bottle",
+        "Price": "$1.00",
+        "Description": "A crisp and revitalizing water bottle, sourced from a natural spring, served chilled and refreshing."
+      },
+      {
+        "Name": "Coke",
+        "Price": "$2.99",
+        "Description": "Crisp, cold Coca-Cola, made with real sugar and a hint of vanilla, quenches your thirst with every sip."
+      },
+      {
+        "Name": "Diet Coke",
+        "Price": "$2.99",
+        "Description": "A crisp and revitalizing soda made with real sugar and a hint of citrus, perfect for a pick-me-up."
+      },
+      {
+        "Name": "Pepsi",
+        "Price": "$2.99",
+        "Description": "Classic American cola made with real sugar and a crisp, refreshing fizz."
+      },
+      {
+        "Name": "Sprite",
+        "Price": "$2.99",
+        "Description": "Sparkling lemon-lime soda infused with a hint of citrus, served chilled and refreshingly fizzy."
+      },
+      {
+        "Name": "Ginger Ale",
+        "Price": "$2.99",
+        "Description": "Sip on our revitalizing Ginger Ale, crafted with real ginger and a hint of sweetness for a refreshing twist."
+      },
+      {
+        "Name": "Ice Tea",
+        "Price": "$2.99",
+        "Description": "A soothing blend of premium black tea leaves and crisp ice, expertly balanced for a refreshing sip."
+      },
+      {
+        "Name": "Perrier Water",
+        "Price": "$2.99",
+        "Description": "Pure and crisp Perrier Water, sourced from natural springs, quenches your thirst with a refreshing simplicity."
+      },
+      {
+        "Name": "Red Bull",
+        "Price": "$3.99",
+        "Description": "Invigorating energy drink made with real sugar, caffeine, and B vitamins for a revitalizing boost."
+      },
+      {
+        "Name": "ThumsUp",
+        "Price": "$3.99",
+        "Description": "A fizzy and revitalizing Indian cola, crafted with real ginger and spices for a tangy kick."
+      },
+      {
+        "Name": "Limca",
+        "Price": "$3.99",
+        "Description": "A revitalizing blend of tangy lime juice, crisp mint, and sparkling water, served over ice."
+      },
+      {
+        "Name": "Fresh Juice Orange",
+        "Price": "$7.99",
+        "Description": "Squeeze of sunshine: 100% fresh orange juice, expertly extracted to quench your thirst."
+      },
+      {
+        "Name": "Lemon Mojito",
+        "Price": "$9.99",
+        "Description": "Fresh lemon, Mint, Sugar Topped with Secret Ingredients"
+      },
+      {
+        "Name": "Deep Blue Sea",
+        "Price": "$11.99",
+        "Description": "Blue Curacao, Margarita Mix, Lime, Mint"
+      },
+      {
+        "Name": "Jaljeera",
+        "Price": "$10.99",
+        "Description": "Lemon Juice, Jaljeera Powder, Spices, Soda, Crispy Boondi."
+      },
+      {
+        "Name": "Virgin Pina Colada",
+        "Price": "$10.99",
+        "Description": "Coconut Milk, Pineapple, Cherry"
+      },
+      {
+        "Name": "Virgin Mango Colada",
+        "Price": "$10.99",
+        "Description": "Coconut Milk, Pineapple, Mango Ice Cream"
+      },
+      {
+        "Name": "Lemon Roohafza",
+        "Price": "$10.99",
+        "Description": "Fresh Lemon, Roohafza, Soda."
+      },
+      {
+        "Name": "Go Green",
+        "Price": "$12.99",
+        "Description": "Kiwi, Cucumber, Apple, Lemonade"
+      },
+      {
+        "Name": "Fruit Punch",
+        "Price": "$12.99",
+        "Description": "Magic of mixed Fresh Fruits Mixed with Juices."
+      },
+      {
+        "Name": "Coke / Diet Coke",
+        "Price": "$2.99",
+        "Description": "Crisp, classic cola made with real sugar and a hint of vanilla, served ice-cold and refreshing."
+      },
+      {
+        "Name": "THUMS UP",
+        "Price": "$3.99",
+        "Description": "Thums Up: A revitalizing, citrusy soda infused with real lime juice and a hint of spices."
+      },
+      {
+        "Name": "Fanta",
+        "Price": "$2.99",
+        "Description": "A vibrant and revitalizing citrus-flavored soda, crafted with natural ingredients and a hint of sweetness."
+      },
+      {
+        "Name": "Virgin Mojito",
+        "Price": "$9.99",
+        "Description": "Fresh Lemon, MInt, Sugar, topped with Soda/Sprite"
+      }
+    ]
+  },
+  "Signature Tales": {
+    "General": [
+      {
+        "Name": "Brampton Bourbon",
+        "Price": "$19.99",
+        "Description": "Bourbon Miniature 60ml, Brown Sugar, Cherry, Coke"
+      },
+      {
+        "Name": "Badnaam Munni",
+        "Price": "$19.99",
+        "Description": "Whiskey 60ml, Orange Marmalade, Cranberry, Wood Smoke, Lemonade"
+      },
+      {
+        "Name": "Dr Mushoor Gulati",
+        "Price": "$19.99",
+        "Description": "Vodka 60ml Syringe, Orange, Cranberry, Blueberry, Homemade Masala Lemonade"
+      },
+      {
+        "Name": "Apple Super Punch",
+        "Price": "$18.99",
+        "Description": "White Rum,Apple,Margarita"
+      },
+      {
+        "Name": "Black Lava",
+        "Price": "$18.99",
+        "Description": "Mezcal,Cointreau,Agave"
+      },
+      {
+        "Name": "Zen Garden",
+        "Price": "$18.99",
+        "Description": "Zested gin,Bergamot Liqueur,Cucumber"
+      },
+      {
+        "Name": "Magic Purple",
+        "Price": "$18.99",
+        "Description": "Gin, Cointreau,Vermouth,Absinthe,Lavender Spring"
+      },
+      {
+        "Name": "Lavender Sour",
+        "Price": "$18.99",
+        "Description": "Gin,Egg White,lavender seed"
+      },
+      {
+        "Name": "Last Wood",
+        "Price": "$18.99",
+        "Description": "Gin,sage leaves,Egg White,Elder flower liqueur"
+      },
+      {
+        "Name": "Chatpata Vodka",
+        "Price": "$19.99",
+        "Description": "Vodka 60ml, Mango Pickle, Mint, Lime, Brown Sugar, Lemonade"
+      },
+      {
+        "Name": "Sheela Ki Jawani",
+        "Price": "$19.99",
+        "Description": "Vodka 60ml, Khus Sharbat, Green Chilli, Lime Juice & Sprite"
+      },
+      {
+        "Name": "Crimson Rose",
+        "Price": "$18.99",
+        "Description": "Black Current Liqueur,Rose Syrup"
+      },
+      {
+        "Name": "Absinthe Sunkiss",
+        "Price": "$18.99",
+        "Description": "Absinthe,Orgeat Syrup,Egg White"
+      },
+      {
+        "Name": "Caramel Rumchata",
+        "Price": "$18.99",
+        "Description": "Baileys,Rumchata,caramel"
+      },
+      {
+        "Name": "Berry Cream",
+        "Price": "$18.99",
+        "Description": "Raspberry vodka, Rumchata,Cream"
+      },
+      {
+        "Name": "Queen",
+        "Price": "$18.99",
+        "Description": "Gin, Dry Vermouth, Sweet Vermouth, Pineapple juice"
+      },
+      {
+        "Name": "Gin Fizz",
+        "Price": "$18.99",
+        "Description": "Gin, Egg white"
+      }
+    ]
+  },
+  "Classic Tales": {
+    "General": [
+      {
+        "Name": "Mojito",
+        "Price": "$17.99",
+        "Description": "White Rum 60ml, Mint, Lime"
+      },
+      {
+        "Name": "Pina Colada",
+        "Price": "$17.99",
+        "Description": "White Rum 60ml, Coconut, Pineapple"
+      },
+      {
+        "Name": "Caesar",
+        "Price": "$17.99",
+        "Description": "Vodka 60ml, Tomato Juice, Worcestershire Sauce, Tabasco, Salt N Pepper"
+      },
+      {
+        "Name": "Sex On The Beach",
+        "Price": "$17.99",
+        "Description": "Vodka 60ml, Peach Schnapps, Cranberry Juice, Orange Juice"
+      },
+      {
+        "Name": "White Russian",
+        "Price": "$17.99",
+        "Description": "Vodka,Kahlua,Cream"
+      },
+      {
+        "Name": "Cotton Punch",
+        "Price": "$17.99",
+        "Description": "Cotton Candy,Lime Juice, Vodka"
+      },
+      {
+        "Name": "Bitter French",
+        "Price": "$17.99",
+        "Description": "Gin,Campari,Lemon Juice"
+      },
+      {
+        "Name": "Gold Pot",
+        "Price": "$17.99",
+        "Description": "60 ml Whiskey,Lime,Honey"
+      },
+      {
+        "Name": "Cosmopolitan",
+        "Price": "$17.99",
+        "Description": "Vodka 60ml, Citrus, Liqueur, Cranberry"
+      },
+      {
+        "Name": "Old Fashion",
+        "Price": "$17.99",
+        "Description": "Bourbon 60ml, Sugar, Bitter Orange"
+      },
+      {
+        "Name": "Whiskey Sour",
+        "Price": "$17.99",
+        "Description": "Bourbon 60ml, Egg White, Lime, Sugar"
+      },
+      {
+        "Name": "Clover Club",
+        "Price": "$17.99",
+        "Description": "Gin,Egg White ,Raspberry Juice,Lemon Juice"
+      },
+      {
+        "Name": "Dirty Martini",
+        "Price": "$17.99",
+        "Description": "Vodka,Dry Vermouth,Olive Juice"
+      },
+      {
+        "Name": "Pain Killer",
+        "Price": "$17.99",
+        "Description": "White Rum, Pineapple Juice, Orange Juice, Coconut Cream"
+      },
+      {
+        "Name": "Rattle Snake",
+        "Price": "$17.99",
+        "Description": "Whiskey, Absinthe, Lemon Juice, Frothee"
+      },
+      {
+        "Name": "Casanova",
+        "Price": "$17.99",
+        "Description": "Champagne, Apple Juice, Raspberry Syrup"
+      }
+    ]
+  },
+  "Beer Tales": {
+    "General": [
+      {
+        "Name": "Trailer",
+        "Price": "$22.99",
+        "Description": "Tequilla  60ml, Orange Liquor 15ml, Lemonade, Beer 207ML"
+      },
+      {
+        "Name": "Chapter",
+        "Price": "$22.99",
+        "Description": "Tequilla 60ml, Berries, Lemonade, Beer 207ML"
+      }
+    ]
+  },
+  "L.I.I.T": {
+    "General": [
+      {
+        "Name": "Sharabbi",
+        "Price": "$24.99",
+        "Description": "Vodka 10ml, Tequila 10ml, White Rum 10ml, Gin 10ml, Triple Sec 10ml, Whiskey 10ml, , Lemonade, Splash Of Orange Juice"
+      },
+      {
+        "Name": "Sky Blue",
+        "Price": "$24.99",
+        "Description": "Vodka 10ml, Tequila 15ml, White Rum 10\nml, Gin 15ml, Triple Sec 10ml, Blue Curacao, Lemonade, and Splash Of Redbull"
+      },
+      {
+        "Name": "Beachish",
+        "Price": "$24.99",
+        "Description": "Vodka 10ml, Tequila 10ml, White Rum 15ml, Gin 15ml, Peach, Lemonade, Topped With Red Wine 60ml."
+      },
+      {
+        "Name": "Classic",
+        "Price": "$22.99",
+        "Description": "Vodka 10ml, Tequila 15ml, White Rum 10ml, Gin 15ml, Triple Sec 10ml, Lemonade, Splash Of Coke"
+      }
+    ]
+  },
+  "Vodka": {
+    "General": [
+      {
+        "Name": "Greygoose 01oz",
+        "Price": "$9.99",
+        "Description": "Crafted from the finest French wheat and distilled with pure spring water, Greygoose 01oz vodka offers a crisp, silky texture."
+      },
+      {
+        "Name": "Ciroc 01oz",
+        "Price": "$9.99",
+        "Description": "Infused with French vanilla and a touch of citrus, our Ciroc 01oz vodka is smooth and velvety."
+      },
+      {
+        "Name": "Belvedere 01oz",
+        "Price": "$9.99",
+        "Description": "Crafted from the finest Polish rye, our Belvedere 01oz vodka is distilled to perfection, showcasing crisp, clean notes of citrus and wheat."
+      },
+      {
+        "Name": "Absolut 01 oz",
+        "Price": "$9.99",
+        "Description": "List Items. Add as many as you would like."
+      }
+    ]
+  },
+  "Tequila": {
+    "General": [
+      {
+        "Name": "Azul 01oz",
+        "Price": "$33.99",
+        "Description": "Handcrafted with 100% blue agave tequila, infused with citrus and spices, then filtered to perfection."
+      },
+      {
+        "Name": "1800 01oz",
+        "Price": "$11.99",
+        "Description": "Smoked agave tequila infused with hints of citrus and oak, aged to perfection in small batches."
+      },
+      {
+        "Name": "Patron Silver 01oz",
+        "Price": "$11.99",
+        "Description": "Made from 100% blue agave, our Patron Silver is a crisp, smooth tequila with hints of citrus and subtle sweetness."
+      },
+      {
+        "Name": "Jose 01oz",
+        "Price": "$9.99",
+        "Description": "Aged to perfection, our Jose 01oz tequila is crafted from 100% blue agave, distilled with precision and aged in American oak barrels."
+      },
+      {
+        "Name": "Casamigo 01oz",
+        "Price": "$14.99",
+        "Description": "Made from 100% blue agave, this premium tequila is aged for 12 months in American oak barrels, imparting a rich, smooth flavor."
+      }
+    ]
+  },
+  "RUM & GIN": {
+    "General": [
+      {
+        "Name": "Bacardi Dark 01oz",
+        "Price": "$9.99",
+        "Description": "Rich, dark rum infused with hints of oak and vanilla, expertly aged for a smooth, velvety finish."
+      },
+      {
+        "Name": "Bacardi White 01oz",
+        "Price": "$9.99",
+        "Description": "A crisp blend of sugarcane and fresh lime zest, expertly distilled into a smooth and refreshing white rum."
+      },
+      {
+        "Name": "Captain Morgan 01oz",
+        "Price": "$9.99",
+        "Description": "Aged to perfection, our Captain Morgan 01oz is a rich blend of dark rum and spices, smooth and velvety on the palate."
+      },
+      {
+        "Name": "Tanqueray 01oz",
+        "Price": "$9.99",
+        "Description": "A crisp blend of Tanqueray gin, lime juice, and ginger beer, served chilled and garnished with a lime wheel."
+      },
+      {
+        "Name": "Bombay Sapphire 01oz",
+        "Price": "$9.99",
+        "Description": "A delicate blend of Bombay Sapphire gin, citrus and botanicals, expertly mixed and served chilled."
+      },
+      {
+        "Name": "Hendricks 01oz",
+        "Price": "$11.99",
+        "Description": "Aged Hendrick's gin infused with rose petals and cucumber, served chilled and garnished with a sprig of mint."
+      }
+    ]
+  },
+  "Scotch": {
+    "General": [
+      {
+        "Name": "Blue Label 01oz",
+        "Price": "$33.99",
+        "Description": "A rich, velvety 01oz Blue Label Scotch, aged 12 years, with subtle hints of vanilla and oak."
+      },
+      {
+        "Name": "Gold Label 01oz",
+        "Price": "$15.99",
+        "Description": "Aged 10 years in American oak, our Gold Label 01oz Scotch whisky unfolds with hints of vanilla and caramel."
+      },
+      {
+        "Name": "Black Label 01oz",
+        "Price": "$10.99",
+        "Description": "Aged 12 years, this rich, smoky Scotch whisky is crafted from the finest malted barley and heather-infused grains."
+      },
+      {
+        "Name": "Chivas 12yrs 01oz",
+        "Price": "$11.99",
+        "Description": "Aged for 12 years in oak barrels, this rich Scotch whisky showcases vanilla, caramel, and subtle smokiness."
+      },
+      {
+        "Name": "Chivas 18yrs 01oz",
+        "Price": "$22.99",
+        "Description": "Aged 18 years in oak barrels, this rich Scotch whisky showcases vanilla, caramel, and subtle sherry notes."
+      },
+      {
+        "Name": "Monkey Shoulder 01oz",
+        "Price": "$11.99",
+        "Description": "A rich blend of malt whiskies from Scotland, expertly aged to reveal notes of vanilla, oak, and subtle smokiness."
+      }
+    ]
+  },
+  "Single Malt": {
+    "General": [
+      {
+        "Name": "Glenlivet 12 01oz",
+        "Price": "$10.99",
+        "Description": "Aged 12 years in American oak, our Glenlivet 12 Single Malt Scotch Whisky offers rich vanilla and caramel notes."
+      },
+      {
+        "Name": "Glenlivet 15 01oz",
+        "Price": "$14.99",
+        "Description": "Aged 15 years in American oak, this rich single malt whisky showcases vanilla and caramel notes."
+      },
+      {
+        "Name": "Glenlivet 18 01oz",
+        "Price": "$22.99",
+        "Description": "Rich, velvety Glenlivet 18 Year Old Single Malt Scotch whisky, aged to perfection in American oak barrels."
+      },
+      {
+        "Name": "Glenfiddich 12 01oz",
+        "Price": "$10.99",
+        "Description": "Aged 12 years in American oak, this single malt whisky offers a rich, honeyed sweetness and subtle vanilla notes."
+      },
+      {
+        "Name": "Glenfiddich 15 01oz",
+        "Price": "$14.99",
+        "Description": "Rich, velvety Glenfiddich 15-year-old single malt whisky, aged in American oak barrels, unfolds with subtle vanilla and oak notes."
+      },
+      {
+        "Name": "Glenfiddich 18 01oz",
+        "Price": "$22.99",
+        "Description": "Rich, velvety Glenfiddich 18-year-old single malt whisky, aged in American oak barrels, unfolds with subtle vanilla and oak notes."
+      },
+      {
+        "Name": "MC Callan 12Yrs 01oz",
+        "Price": "$17.99",
+        "Description": "Aged 12 years, this rich Single Malt Scotch whisky showcases notes of vanilla, oak, and subtle smokiness."
+      },
+      {
+        "Name": "Singleton 01oz",
+        "Price": "$11.99",
+        "Description": "Aged to perfection, this 01oz Singleton Single Malt whisky presents rich, velvety smooth notes of vanilla and caramel."
+      }
+    ]
+  },
+  "Liquors": {
+    "General": [
+      {
+        "Name": "Jagermeister 01oz",
+        "Price": "$8.99",
+        "Description": "A rich blend of 57 herbs and spices, expertly distilled to reveal subtle notes of vanilla and caramel."
+      },
+      {
+        "Name": "Malibu 01oz",
+        "Price": "$7.99",
+        "Description": "Aged 2 years in American oak barrels, our Malibu 01oz whiskey showcases rich vanilla and caramel notes."
+      },
+      {
+        "Name": "Jager Bomb 01oz",
+        "Price": "$12.99",
+        "Description": "Rich, velvety Baileys Irish Cream and smooth Jagermeister liqueurs blend in perfect harmony."
+      },
+      {
+        "Name": "Baileys 01oz",
+        "Price": "$7.99",
+        "Description": "Rich Irish cream liqueur infused with velvety vanilla and subtle coffee notes, expertly blended to perfection."
+      },
+      {
+        "Name": "Kahlua 01oz",
+        "Price": "$7.99",
+        "Description": "Rich, velvety Kahl\u00faa liqueur, expertly crafted with Arabica coffee, vanilla, and caramel notes."
+      }
+    ]
+  },
+  "Beer": {
+    "General": [
+      {
+        "Name": "Corona 330ml",
+        "Price": "$8.99",
+        "Description": "A crisp, golden-hued Mexican lager brewed with rice, wheat, and a hint of citrus, refreshing and easy-drinking."
+      },
+      {
+        "Name": "Stella Artois 330ml",
+        "Price": "$8.99",
+        "Description": "Crisp, golden-hued Stella Artois, brewed with Saaz hops and a hint of malty sweetness."
+      },
+      {
+        "Name": "Moosehead 330ml",
+        "Price": "$8.99",
+        "Description": "Rich, malty flavors of roasted barley and subtle hints of citrus, brewed with precision in the Moosehead tradition."
+      },
+      {
+        "Name": "Molson Canadian 330ml",
+        "Price": "$8.99",
+        "Description": "A crisp, golden-hued lager brewed with Canadian malt and hops, offering a refreshing, smooth finish."
+      },
+      {
+        "Name": "BEER PITCHER",
+        "Price": "$24.99",
+        "Description": "A selection of our finest craft beers, served chilled and poured directly from the pitcher."
+      },
+      {
+        "Name": "Heineken 330ml",
+        "Price": "$8.99",
+        "Description": "A crisp, refreshing pour of Heineken's iconic lager, brewed with European hops and barley."
+      },
+      {
+        "Name": "Budweiser 330ml",
+        "Price": "$8.99",
+        "Description": "A crisp, golden lager brewed with barley, rice, and hops, offering a refreshing, smooth finish."
+      },
+      {
+        "Name": "STELLA PINT",
+        "Price": "$8.99",
+        "Description": "A crisp, golden-hued pilsner brewed with Saaz hops and a touch of citrus, finishing dry and refreshing."
+      },
+      {
+        "Name": "BUDWEISER PINT",
+        "Price": "$8.99",
+        "Description": "A crisp, cold pour of America's iconic lager, brewed with barley, hops, and a hint of sweetness."
+      },
+      {
+        "Name": "MOLSON PINT",
+        "Price": "$8.99",
+        "Description": "A crisp, refreshing pour of Canada's finest lager, brewed with pale malts and noble hops."
+      },
+      {
+        "Name": "CARLSBERG PINT",
+        "Price": "$8.99",
+        "Description": "Freshly poured from the tap, our Carlsberg Pint boasts a crisp, malty flavor with hints of sweetness and subtle hoppiness."
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Kingfisher 330ml",
+        "Price": "$9.99",
+        "Description": "A crisp, golden-hued lager brewed with premium hops and a hint of citrus, perfect for sipping."
+      }
+    ]
+  },
+  "Winery & Sangria": {
+    "General": [
+      {
+        "Name": "Red Wine (5oz)",
+        "Price": "$10.99",
+        "Description": "A rich blend of dark fruit flavors and subtle oak notes from our carefully selected red wine."
+      },
+      {
+        "Name": "Red Wine (8oz)",
+        "Price": "$14.99",
+        "Description": "A rich, velvety blend of Cabernet Sauvignon and Merlot, aged to perfection in French oak barrels."
+      },
+      {
+        "Name": "White Wine (5oz)",
+        "Price": "$10.99",
+        "Description": "A crisp glass of our Sauvignon Blanc, showcasing citrus notes and hints of green apple from the Loire Valley."
+      },
+      {
+        "Name": "White Wine (8oz)",
+        "Price": "$14.99",
+        "Description": "A crisp glass of our Sauvignon Blanc, showcasing notes of citrus and grassy undertones."
+      },
+      {
+        "Name": "Berry Sangria Red",
+        "Price": "$22.99",
+        "Description": "A refreshing blend of Merlot, mixed berries, and citrus, served chilled and garnished with fresh mint."
+      },
+      {
+        "Name": "Berry Sangria Rose",
+        "Price": "$22.99",
+        "Description": "A refreshing blend of fresh berries, citrus, and rose-infused wine, served chilled and garnished with a sprig of mint."
+      }
+    ]
+  },
+  "Irish, Cognac & Bourbon": {
+    "General": [
+      {
+        "Name": "Jameson 01oz",
+        "Price": "$9.99",
+        "Description": "Rich, velvety Jameson Irish Whiskey, expertly blended with hints of vanilla and oak."
+      },
+      {
+        "Name": "Jack Daniel 01oz",
+        "Price": "$9.99",
+        "Description": "Aged to perfection, our Jack Daniel's whiskey-infused Irish cream liqueur is smooth, rich, and velvety, with a hint of vanilla."
+      },
+      {
+        "Name": "Hennessy 01oz",
+        "Price": "$13.99",
+        "Description": "Rich Hennessy cognac is expertly infused with smooth Irish whiskey, served chilled."
+      },
+      {
+        "Name": "Makers Mark 01oz",
+        "Price": "$9.99",
+        "Description": "Rich, velvety Makers Mark whiskey is expertly poured over crushed ice, showcasing its subtle vanilla and oak notes."
+      }
+    ]
+  },
+  "Mocktails": {
+    "General": [
+      {
+        "Name": "Chocolate Martini",
+        "Price": "$12.99",
+        "Description": "Chocolate syrup,Cacao Powder, Milk"
+      },
+      {
+        "Name": "Rose Fiz",
+        "Price": "$12.99",
+        "Description": "Egg White,rose essential,Lemonade"
+      },
+      {
+        "Name": "Pineapple Cobler",
+        "Price": "$12.99",
+        "Description": "Pineapple Juice,lime juice,Strawberry juice"
+      },
+      {
+        "Name": "Guava Lemonade",
+        "Price": "$12.99",
+        "Description": "Guava puree,lime juice, lemonade"
+      },
+      {
+        "Name": "Fruit Sangria",
+        "Price": "$12.99",
+        "Description": "Mix of Fruit Juices with Sparkling Water"
+      },
+      {
+        "Name": "Appletini mock",
+        "Price": "$12.99",
+        "Description": "Green apple Syrup, Lemon Juice,apple Juice"
+      },
+      {
+        "Name": "Virgin Colada",
+        "Price": "$10.99",
+        "Description": "Coconut Milk, Pineapple, Cherry"
+      },
+      {
+        "Name": "Fresh Lime Soda",
+        "Price": "$8.99",
+        "Description": "Fresh lime juice and sparkling water harmonize in a revitalizing blend, finished with a touch of sugar and a sprig of mint."
+      },
+      {
+        "Name": "Herbal Pineapple",
+        "Price": "$12.99",
+        "Description": "Blend of Pineapple with Cilantro"
+      },
+      {
+        "Name": "Spicy Mango",
+        "Price": "$12.99",
+        "Description": "Mango with a MaxicanTwist of Spices"
+      },
+      {
+        "Name": "Ginger Mango",
+        "Price": "$12.99",
+        "Description": "Fresh ginger and ripe mango pureed with a hint of lime, served chilled and garnished with a sprig of mint."
+      },
+      {
+        "Name": "Kiwi Splash",
+        "Price": "$12.99",
+        "Description": "Fresh Kiwi, Mint Leaves, Lime Juice,Kiwi Syrup"
+      },
+      {
+        "Name": "Granate Mojito",
+        "Price": "$12.99",
+        "Description": "Pomogranate, mint Leaves, Lime."
+      },
+      {
+        "Name": "Blue Oceans",
+        "Price": "$12.99",
+        "Description": "Blueberry puree, fresh blueberry, lime juice"
+      }
+    ],
+    "Vegetarian": [
+      {
+        "Name": "Johnny Vegas",
+        "Price": "$12.99",
+        "Description": "Raspberry, Lime Juice, Cream"
+      }
+    ]
+  },
+  "Shooters": {
+    "General": [
+      {
+        "Name": "Brain Hamarage (Dessert Shot) 01oz",
+        "Price": "$11.99",
+        "Description": "A rich, velvety blend of dark chocolate and creamy hazelnut liqueur, expertly balanced in a 1oz shot."
+      },
+      {
+        "Name": "Chubby Blue",
+        "Price": "$11.99",
+        "Description": "Grenadine,Blue Curacao,Bacardi"
+      },
+      {
+        "Name": "b52",
+        "Price": "$11.99",
+        "Description": "Coffee Liqueur, Baileys,Grand Mariner"
+      },
+      {
+        "Name": "Hemorage",
+        "Price": "$11.99",
+        "Description": "Peach schnapps,Irish cream,Grand Mariner"
+      },
+      {
+        "Name": "Hypno Blue",
+        "Price": "$11.99",
+        "Description": "Blue curacao,Hypnotic,coconut rum"
+      },
+      {
+        "Name": "Nuclear Reactor",
+        "Price": "$11.99",
+        "Description": "Midori,Lime Juice,Blue Curacao,"
+      },
+      {
+        "Name": "Irish Flag",
+        "Price": "$11.99",
+        "Description": "Mint Liqueur,Irish Cream,Grand Mariner"
+      },
+      {
+        "Name": "White Fumes",
+        "Price": "$11.99",
+        "Description": "Melon Liqueur,Baileys,Grenadine drop"
+      }
+    ],
+    "Non-Vegetarian": [
+      {
+        "Name": "Blue Jelly Fish",
+        "Price": "$11.99",
+        "Description": "Vodka,Blue Curacao,White Cream"
+      }
+    ]
+  },
+  "Freaky Shakes": {
+    "General": [
+      {
+        "Name": "Oreo Peanut Butter",
+        "Price": "$12.99",
+        "Description": "Cookies With Peanut Butter Shake It Sip It"
+      },
+      {
+        "Name": "Kids Favourite Kitkat",
+        "Price": "$12.99",
+        "Description": "Kitkat Shake Kids All Time Favourite"
+      },
+      {
+        "Name": "Birthday Gourmet",
+        "Price": "$12.99",
+        "Description": "Vanilla Flavoured with milk"
+      },
+      {
+        "Name": "Butchew",
+        "Price": "$12.99",
+        "Description": "Vanilla, Almonds and Cashews"
+      },
+      {
+        "Name": "Child Hood Story",
+        "Price": "$12.99",
+        "Description": "Rainbow Vanilla Shake"
+      },
+      {
+        "Name": "Strawberry",
+        "Price": "$12.99",
+        "Description": "Classic Strawberry Shake"
+      },
+      {
+        "Name": "Cacao-Nut",
+        "Price": "$13.99",
+        "Description": "Vanilla Ice Cream Shake with Chocolate Syrup, M&M"
+      },
+      {
+        "Name": "Ape Fudge",
+        "Price": "$13.99",
+        "Description": "Classic Apple shake with vanilla, cardamom powder, cashew and almonds"
+      }
+    ]
+  },
+  "Angaron Se Veg": {
+    "General": [
+      {
+        "Name": "Soya Chaap Station",
+        "Price": "$19.99",
+        "Description": "Savoury soya chaap with a blend of spices."
+      },
+      {
+        "Name": "Paneer Station",
+        "Price": "$19.99",
+        "Description": "Tender paneer cubes marinated in a rich blend of Indian spices, grilled to perfection."
+      }
+    ],
+    "Vegetarian": [
+      {
+        "Name": "Veg Kabab Platter",
+        "Price": "$34.99",
+        "Description": "The ultimate sampler - varieties of paneer tikka bhathi, paneer tikka malai, soya chaap malai, soya chaap bhathi, and veg kababs."
+      }
+    ]
+  },
+  "Angaron Se Non - Veg": {
+    "Non-Vegetarian": [
+      {
+        "Name": "Chicken Tandoori Station",
+        "Price": "$20.99",
+        "Description": "Marinated chicken cooked in a traditional Indian style."
+      },
+      {
+        "Name": "Multani Lamb Chops",
+        "Price": "$25.99",
+        "Description": "Slowly cooked tender lamb in perfectly balanced infusion of cloves, and black cardamom."
+      },
+      {
+        "Name": "Mutton Seekh Kabab",
+        "Price": "$16.99",
+        "Description": "Tender mutton skewers, rich in flavour."
+      }
+    ],
+    "General": [
+      {
+        "Name": "Tangdi Kabab",
+        "Price": "$15.99",
+        "Description": "Tangdi of chicken, reserved overnight in a yoghurt marinade and finished in tandoor."
+      },
+      {
+        "Name": "Kebab Tikka Junction",
+        "Price": "$15.99",
+        "Description": "Tender kebabs in a rich, aromatic blend of spices."
+      }
+    ],
+    "Vegetarian": [
+      {
+        "Name": "Non - Veg Kabab Platter",
+        "Price": "$38.99",
+        "Description": "The ultimate sampler - a combination of the kebabs on offer, chicken tikka, lamb chop, Amritsari fried fish, chicken seekh kebabs and tangdi kebab."
+      }
+    ]
+  }
+}
